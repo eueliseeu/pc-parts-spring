@@ -47,7 +47,7 @@ mvn -version
 
    ```bash
    git clone <URL_DO_REPOSITORIO>
-   cd montagem-do-pc-spring-boot-rest
+   cd pc-parts-spring
    ```
 
 2. Inicie a aplicação:
